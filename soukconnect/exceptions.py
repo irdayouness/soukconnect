@@ -31,3 +31,16 @@ class PanierVideError(ErreurSoukConnectError):
 
 class TransitionInterditeError(ErreurSoukConnectError):
     """Le statut actuel de la commande n'autorise pas cette action."""
+
+
+class PaiementRefuseError(ErreurSoukConnectError):
+    """Le moyen de paiement ne peut pas encaisser le montant demandé."""
+
+
+# Compatibilité avec les noms historiques, encore utilisés par les clients du paquet.
+ErreurSoukConnect = ErreurSoukConnectError
+StockInsuffisant = StockInsuffisantError
+QuantiteInvalide = QuantiteInvalideError
+PanierVide = PanierVideError
+TransitionInterdite = TransitionInterditeError
+PaiementRefuse = PaiementRefuseError
